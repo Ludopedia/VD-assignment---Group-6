@@ -20,6 +20,7 @@ inputs.T = ones(2, length(inputs.time))*300;
 inputs.inclin_angle = 0*pi/180; % [rad]
 
 % Steering angle:
-inputs.delta = ones(size(inputs.time))*pi/12;
+% inputs.delta = ones(size(inputs.time))*pi/12;
+inputs.delta = GetInputSignal(inputs.dt, vehicle_param.ratio);
 
 end

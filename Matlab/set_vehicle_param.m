@@ -12,7 +12,7 @@ vehicle_param.M = 1500; % vehicle mass [kg]
 vehicle_param.Izz = 2058; % vehicle moment of inertia [kgm²]
 vehicle_param.L = 3.18; % Wheel base [m]
 vehicle_param.h = 0.5;  % cog heigth wrt wheel axle [m]
-vehicle_param.a = 1.531;  % Distance between front axle and cog [m]
+vehicle_param.a = 1.609;  % Distance between front axle and cog [m] (adapted)
 vehicle_param.b = vehicle_param.L-vehicle_param.a;
 
 % Aerodynamic data
@@ -33,5 +33,7 @@ vehicle_param.mu = 1; % friction constant between wheel-road [/]
 % Vehicle data
 vehicle_param.tf = 1.8; % Track width of the front axle [m]
 vehicle_param.tr = 1.8; % Track width of the rear axle [m]
+
+vehicle_param.ratio = 2/3; % steering ratio
 
 end
