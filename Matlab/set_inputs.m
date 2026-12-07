@@ -5,7 +5,7 @@ function inputs = set_inputs(vehicle_param)
 %
 
 % Obligatory time information:
-inputs.dt = 0.001;
+inputs.dt = 0.002;
 inputs.time = (0:inputs.dt:6);
 
 
@@ -13,7 +13,7 @@ inputs.time = (0:inputs.dt:6);
 % torque, ...)
 
 % Wheel Torque:
-inputs.T = ones(2, length(inputs.time))*300;
+inputs.T = ones(2, length(inputs.time))*200;
 
 
 % Inclination of road:
