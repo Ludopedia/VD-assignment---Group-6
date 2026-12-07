@@ -213,273 +213,273 @@ Solution of accelerations in local coordinates:
 
  Element: ARB_L-piece_left
     Coordinate    Acceleration
-    X             -471.519    
-    Y             -181.782    
-    Z              260.855    
-    OMEGAD_XL    -0.468697E-01
-    OMEGAD_YL    -0.539730    
-    OMEGAD_ZL    -0.358962    
+    X             -387.687    
+    Y             -215.885    
+    Z              51.8315    
+    OMEGAD_XL    -0.466523E-01
+    OMEGAD_YL    -0.670059    
+    OMEGAD_ZL    -0.776862E-01
 
  Element: ARB_L-piece_right
     Coordinate    Acceleration
-    X             -420.981    
-    Y             -121.496    
-    Z             -382.002    
-    OMEGAD_XL    -0.467614E-01
-    OMEGAD_YL    -0.472709E-01
-    OMEGAD_ZL      1.43152    
+    X             -337.800    
+    Y             -90.7740    
+    Z             -592.356    
+    OMEGAD_XL    -0.465438E-01
+    OMEGAD_YL     0.810805E-01
+    OMEGAD_ZL      1.71364    
 
  Element: ARB_connector_left
     Coordinate    Acceleration
-    X             -491.978    
-    Y             -171.409    
-    Z              324.878    
-    OMEGAD_XL    -0.101007    
-    OMEGAD_YL    -0.468929E-01
-    OMEGAD_ZL    -0.640279    
+    X             -414.178    
+    Y             -205.480    
+    Z              184.658    
+    OMEGAD_XL     0.208994    
+    OMEGAD_YL    -0.466713E-01
+    OMEGAD_ZL    -0.641353    
 
  Element: ARB_connector_right
     Coordinate    Acceleration
-    X             -428.930    
-    Y             -110.861    
-    Z             -184.649    
-    OMEGAD_XL      1.28122    
-    OMEGAD_YL    -0.467219E-01
-    OMEGAD_ZL    -0.640288    
+    X             -351.818    
+    Y             -80.1080    
+    Z             -326.504    
+    OMEGAD_XL      1.59116    
+    OMEGAD_YL    -0.465000E-01
+    OMEGAD_ZL    -0.641362    
 
  Element: Chassis
     Coordinate    Acceleration
-    X             -401.482    
-    Y              32.6195    
-    Z             -270.918    
-    OMEGAD_XL     0.640339    
-    OMEGAD_YL    -0.132337    
-    OMEGAD_ZL    -0.459777E-01
+    X             -404.276    
+    Y              32.6299    
+    Z             -269.235    
+    OMEGAD_XL     0.641412    
+    OMEGAD_YL     0.434405E-01
+    OMEGAD_ZL    -0.457545E-01
 
  Element: Steering_cardan_p
     Coordinate    Acceleration
-    X             -499.939    
-    Y             -356.789    
-    Z              22.3495    
-    OMEGAD_XL    -0.194061    
-    OMEGAD_YL    -0.625897    
-    OMEGAD_ZL    -0.159412E-01
+    X             -378.483    
+    Y             -358.629    
+    Z             -223.373    
+    OMEGAD_XL    -0.112124    
+    OMEGAD_YL    -0.611274    
+    OMEGAD_ZL    -0.170769    
 
  Element: Steering_cardan_sw
     Coordinate    Acceleration
-    X             -456.639    
-    Y             -98.3371    
-    Z              142.726    
-    OMEGAD_XL    -0.552947    
-    OMEGAD_YL     0.351803    
-    OMEGAD_ZL    -0.120151E-01
+    X             -410.380    
+    Y             -99.9791    
+    Z             -38.9664    
+    OMEGAD_XL    -0.575884    
+    OMEGAD_YL     0.256539    
+    OMEGAD_ZL     0.133922    
 
  Element: Steering_col_conrod
     Coordinate    Acceleration
-    X             -465.238    
-    Y             -149.678    
-    Z              118.791    
-    OMEGAD_XL    -0.306599    
-    OMEGAD_YL     0.349964    
-    OMEGAD_ZL    -0.461718    
+    X             -404.041    
+    Y             -151.359    
+    Z             -75.6354    
+    OMEGAD_XL    -0.441517    
+    OMEGAD_YL     0.265253    
+    OMEGAD_ZL    -0.387419    
 
  Element: Steering_col_ext
     Coordinate    Acceleration
-    X             -485.869    
-    Y             -272.832    
-    Z              61.3979    
-    OMEGAD_XL     0.464389    
-    OMEGAD_YL     0.286520E-01
-    OMEGAD_ZL     0.461717    
+    X             -388.840    
+    Y             -274.608    
+    Z             -163.527    
+    OMEGAD_XL     0.499214    
+    OMEGAD_YL    -0.126804    
+    OMEGAD_ZL     0.387422    
 
  Element: Steering_col_pin
     Coordinate    Acceleration
-    X             -502.921    
-    Y             -372.134    
-    Z              21.0529    
-    OMEGAD_XL     0.934416E-01
-    OMEGAD_YL    -0.516601    
-    OMEGAD_ZL    -0.392495    
+    X             -377.212    
+    Y             -373.977    
+    Z             -225.346    
+    OMEGAD_XL    -0.811971E-01
+    OMEGAD_YL    -0.498310    
+    OMEGAD_ZL    -0.400605    
 
  Element: Steering_col_wheel
     Coordinate    Acceleration
-    X             -441.745    
-    Y             -41.5076    
-    Z              92.3251    
-    OMEGAD_XL    -0.507122    
-    OMEGAD_YL     0.368626    
-    OMEGAD_ZL    -0.191319    
+    X             -415.603    
+    Y             -42.9540    
+    Z             -24.6099    
+    OMEGAD_XL    -0.464305    
+    OMEGAD_YL     0.445294    
+    OMEGAD_ZL    -0.390434E-01
 
  Element: Steering_rack
     Coordinate    Acceleration
-    X             -517.557    
-    Y             -482.880    
-    Z             -86.5759    
-    OMEGAD_XL    -0.510924    
-    OMEGAD_YL    -0.388720    
-    OMEGAD_ZL    -0.132337    
+    X             -362.038    
+    Y             -484.705    
+    Z             -326.338    
+    OMEGAD_XL    -0.511945    
+    OMEGAD_YL    -0.389121    
+    OMEGAD_ZL     0.434405E-01
 
  Element: Steering_tierod_left
     Coordinate    Acceleration
-    X             -474.733    
-    Y             -112.098    
-    Z              218.723    
-    OMEGAD_XL    -0.138526    
-    OMEGAD_YL    -0.411484    
-    OMEGAD_ZL     0.639085E-01
+    X             -410.981    
+    Y             -106.549    
+    Z              146.349    
+    OMEGAD_XL    -0.206677    
+    OMEGAD_YL    -0.842400    
+    OMEGAD_ZL    -0.187611    
 
  Element: Steering_tierod_right
     Coordinate    Acceleration
-    X             -394.084    
-    Y             -125.494    
-    Z             -28.0566    
-    OMEGAD_XL    -0.683328E-02
-    OMEGAD_YL     0.497242    
-    OMEGAD_ZL     0.503279E-01
+    X             -330.581    
+    Y             -134.130    
+    Z             -101.348    
+    OMEGAD_XL     0.614077E-01
+    OMEGAD_YL     0.925786    
+    OMEGAD_ZL    -0.200548    
 
  Element: Susp_fl_Knuckle
     Coordinate    Acceleration
-    X             -469.835    
-    Y             -57.9117    
-    Z              329.794    
-    OMEGAD_XL     0.300475    
-    OMEGAD_YL    -0.507314    
-    OMEGAD_ZL     0.136051    
+    X             -425.517    
+    Y             -15.7379    
+    Z              304.612    
+    OMEGAD_XL     0.243181    
+    OMEGAD_YL    -0.547342    
+    OMEGAD_ZL     0.375871    
 
  Element: Susp_fl_LCA
     Coordinate    Acceleration
-    X             -484.468    
-    Y             -162.739    
-    Z              306.045    
-    OMEGAD_XL    -0.475985E-01
-    OMEGAD_YL     0.223603    
-    OMEGAD_ZL     0.709849E-01
+    X             -412.741    
+    Y             -166.279    
+    Z              116.286    
+    OMEGAD_XL    -0.450593E-01
+    OMEGAD_YL     0.660752    
+    OMEGAD_ZL     0.910412    
 
  Element: Susp_fl_Strut
     Coordinate    Acceleration
-    X             -427.366    
-    Y              120.606    
-    Z              384.861    
-    OMEGAD_XL    -0.573315    
-    OMEGAD_YL    -0.192828    
-    OMEGAD_ZL    -0.102563E-05
+    X             -440.145    
+    Y              111.394    
+    Z              113.357    
+    OMEGAD_XL    -0.586861    
+    OMEGAD_YL    -0.317795    
+    OMEGAD_ZL    -0.102055E-05
 
  Element: Susp_fr_Knuckle
     Coordinate    Acceleration
-    X             -389.040    
-    Y             -158.799    
-    Z              51.7135    
-    OMEGAD_XL     0.118742    
-    OMEGAD_YL    -0.559811    
-    OMEGAD_ZL    -0.234411E-01
+    X             -341.996    
+    Y             -202.335    
+    Z              24.8820    
+    OMEGAD_XL     0.604942E-01
+    OMEGAD_YL    -0.549137    
+    OMEGAD_ZL    -0.265426    
 
  Element: Susp_fr_LCA
     Coordinate    Acceleration
-    X             -427.477    
-    Y             -160.153    
-    Z             -229.506    
-    OMEGAD_XL    -0.448580E-01
-    OMEGAD_YL    -0.884546    
-    OMEGAD_ZL     -1.28783    
+    X             -356.071    
+    Y             -160.279    
+    Z             -420.917    
+    OMEGAD_XL    -0.467553E-01
+    OMEGAD_YL     -1.60884    
+    OMEGAD_ZL     -1.89369    
 
  Element: Susp_fr_Strut
     Coordinate    Acceleration
-    X             -383.967    
-    Y              132.914    
-    Z             -501.474    
-    OMEGAD_XL    -0.260174    
-    OMEGAD_YL     0.450405    
-    OMEGAD_ZL     0.626313E-06
+    X             -397.148    
+    Y              138.183    
+    Z             -774.511    
+    OMEGAD_XL    -0.247164    
+    OMEGAD_YL     0.326939    
+    OMEGAD_ZL     0.623429E-06
 
  Element: Susp_rl_Knuckle
     Coordinate    Acceleration
-    X             -473.197    
-    Y             -206.956    
-    Z              141.308    
-    OMEGAD_XL     0.723973E-01
-    OMEGAD_YL    -0.683690    
-    OMEGAD_ZL    -0.105241    
+    X             -427.519    
+    Y             -231.017    
+    Z              154.294    
+    OMEGAD_XL    -0.796139E-01
+    OMEGAD_YL    -0.566750    
+    OMEGAD_ZL    -0.237108E-01
 
  Element: Susp_rl_LCA
     Coordinate    Acceleration
-    X             -485.593    
-    Y             -305.180    
-    Z              10.2359    
-    OMEGAD_XL    -0.424312E-01
-    OMEGAD_YL    -0.936538    
-    OMEGAD_ZL    -0.324747    
+    X             -414.235    
+    Y             -309.479    
+    Z              144.690    
+    OMEGAD_XL    -0.469905E-01
+    OMEGAD_YL    -0.169239E-01
+    OMEGAD_ZL    -0.558636E-01
 
  Element: Susp_rl_Strut
     Coordinate    Acceleration
-    X             -430.165    
-    Y             -29.3360    
-    Z             -26.8472    
-    OMEGAD_XL    -0.679417    
-    OMEGAD_YL     0.148547    
-    OMEGAD_ZL     0.255396E-06
+    X             -435.921    
+    Y             -18.5632    
+    Z              246.395    
+    OMEGAD_XL    -0.569683    
+    OMEGAD_YL    -0.227872E-01
+    OMEGAD_ZL     0.256767E-06
 
  Element: Susp_rr_Knuckle
     Coordinate    Acceleration
-    X             -399.754    
-    Y             -213.450    
-    Z             -1061.08    
-    OMEGAD_XL     0.163563    
-    OMEGAD_YL    -0.662386    
-    OMEGAD_ZL    -0.246685E-01
+    X             -355.064    
+    Y             -189.070    
+    Z             -1048.19    
+    OMEGAD_XL     0.956576E-02
+    OMEGAD_YL    -0.772073    
+    OMEGAD_ZL    -0.108473    
 
  Element: Susp_rr_LCA
     Coordinate    Acceleration
-    X             -424.929    
-    Y             -307.583    
-    Z             -935.114    
-    OMEGAD_XL    -0.515749E-01
-    OMEGAD_YL    -0.701253    
-    OMEGAD_ZL     0.485167    
+    X             -354.179    
+    Y             -303.002    
+    Z             -801.678    
+    OMEGAD_XL    -0.449207E-01
+    OMEGAD_YL     -1.62400    
+    OMEGAD_ZL     0.737535    
 
  Element: Susp_rr_Strut
     Coordinate    Acceleration
-    X             -367.721    
-    Y             -29.2636    
-    Z             -923.256    
-    OMEGAD_XL    -0.671899    
-    OMEGAD_YL     0.918865E-01
-    OMEGAD_ZL    -0.202909E-06
+    X             -373.653    
+    Y             -40.0854    
+    Z             -651.327    
+    OMEGAD_XL    -0.774675    
+    OMEGAD_YL    -0.817643E-01
+    OMEGAD_ZL    -0.203115E-06
 
  Element: Wheel_fl
     Coordinate    Acceleration
-    X              9261.22    
-    Y             -476.398    
-    Z              23012.3    
-    OMEGAD_XL      2.19031    
-    OMEGAD_YL    -0.565727    
-    OMEGAD_ZL     0.577156    
+    X              9308.75    
+    Y             -447.430    
+    Z              22996.8    
+    OMEGAD_XL      2.19138    
+    OMEGAD_YL    -0.458679    
+    OMEGAD_ZL     0.741558    
 
  Element: Wheel_fr
     Coordinate    Acceleration
-    X              8596.99    
-    Y             -88.3479    
-    Z              22665.6    
-    OMEGAD_XL    -0.247324    
-    OMEGAD_YL    -0.465362    
-    OMEGAD_ZL     0.162743    
+    X              8643.56    
+    Y             -120.859    
+    Z              22648.5    
+    OMEGAD_XL    -0.246256    
+    OMEGAD_YL    -0.604164    
+    OMEGAD_ZL     0.217142E-01
 
  Element: Wheel_rl
     Coordinate    Acceleration
-    X              24245.6    
-    Y             -34.7929    
-    Z              2725.92    
-    OMEGAD_XL     -9.62832    
-    OMEGAD_YL     0.362285    
-    OMEGAD_ZL     0.583217    
+    X              24301.4    
+    Y             -52.1910    
+    Z              2725.41    
+    OMEGAD_XL     -9.62825    
+    OMEGAD_YL     0.290921    
+    OMEGAD_ZL     0.496881    
 
  Element: Wheel_rr
     Coordinate    Acceleration
-    X              25410.9    
-    Y             -289.761    
-    Z              5637.38    
-    OMEGAD_XL     -16.2404    
-    OMEGAD_YL     0.620243E-03
-    OMEGAD_ZL     0.919432    
+    X              25465.4    
+    Y             -271.783    
+    Z              5636.48    
+    OMEGAD_XL     -16.2402    
+    OMEGAD_YL     0.780968E-01
+    OMEGAD_ZL     0.996239    
 
  Element: the_ground
     Coordinate    Acceleration
@@ -503,7 +503,7 @@ Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
   Warning flag            =    462
-  Current simulation time =   0.347649E-04
+  Current simulation time =   0.346743E-04
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -615,13 +615,6 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.11000000000000.
 No side view instant center calculated.
 
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    692
-  Current simulation time =   0.115119
-
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.12000000000000.
@@ -681,13 +674,6 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.17000000000000.
 No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    122
-  Current simulation time =   0.174210
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -759,13 +745,6 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.24000000000000.
 No side view instant center calculated.
 
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    627
-  Current simulation time =   0.248049
-
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.25000000000000.
@@ -775,13 +754,6 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.25000000000000.
 No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    567
-  Current simulation time =   0.250010
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -833,6 +805,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.30000000000000.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    636
+  Current simulation time =   0.300537
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.31000000000000.
@@ -862,6 +841,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.33000000000000.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    766
+  Current simulation time =   0.330093
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -1013,6 +999,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.48000000000000.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    725
+  Current simulation time =   0.480000
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.49000000000000.
@@ -1032,6 +1025,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.50000000000000.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    580
+  Current simulation time =   0.508778
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -1092,6 +1092,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.56000000000000.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    145
+  Current simulation time =   0.560009
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -1173,6 +1180,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.64000000000000.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    626
+  Current simulation time =   0.647133
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.65000000000000.
@@ -1182,13 +1196,6 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.65000000000000.
 No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    185
-  Current simulation time =   0.650952
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -1230,6 +1237,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.69000000000000.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    788
+  Current simulation time =   0.690010
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time = 0.70000000000000.
@@ -1264,8 +1278,8 @@ No side view instant center calculated.
 Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
-  Warning flag            =    147
-  Current simulation time =   0.720452
+  Warning flag            =    715
+  Current simulation time =   0.721280
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -1567,272 +1581,272 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  1.0200000000000.
 No side view instant center calculated.
 
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.0900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.1900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.2800000000000.
+No side view instant center calculated.
+
 [1027]
 Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
-  Warning flag            =    687
-  Current simulation time =    1.02966
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.0900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.1900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.2800000000000.
-No side view instant center calculated.
+  Warning flag            =    406
+  Current simulation time =    1.28075
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -1852,6 +1866,1290 @@ No side view instant center calculated.
 [1467]
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  1.3000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.3900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4800000000000.
+No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    196
+  Current simulation time =    1.48039
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.4900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.5900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.6900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.7900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.8900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  1.9900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.0900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.1900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2700000000000.
+No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    601
+  Current simulation time =    2.27013
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.2900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.3900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.4900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.5700000000000.
 No side view instant center calculated.
 
 [1027]
@@ -1859,1312 +3157,7 @@ Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
   Warning flag            =    144
-  Current simulation time =    1.30001
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.3900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.4900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.5900000000000.
-No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    799
-  Current simulation time =    1.59028
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6800000000000.
-No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    678
-  Current simulation time =    1.68837
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.6900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7200000000000.
-No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    637
-  Current simulation time =    1.72024
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.7900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.8900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  1.9900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.0900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.1900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.2900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3600000000000.
-No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    593
-  Current simulation time =    2.36001
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.3900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.4900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.5700000000000.
-No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    605
-  Current simulation time =    2.57001
+  Current simulation time =    2.57031
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -3336,42 +3329,42 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  2.7400000000000.
 No side view instant center calculated.
 
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.7500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.7500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.7600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.7600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.7700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.7700000000000.
+No side view instant center calculated.
+
 [1027]
 Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
-  Warning flag            =    637
-  Current simulation time =    2.74020
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.7500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.7500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.7600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.7600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.7700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.7700000000000.
-No side view instant center calculated.
+  Warning flag            =    691
+  Current simulation time =    2.77604
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -3443,6 +3436,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  2.8400000000000.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    489
+  Current simulation time =    2.84363
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  2.8500000000000.
@@ -3481,34 +3481,34 @@ No side view instant center calculated.
 [1467]
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  2.8800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.8900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.8900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.9000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  2.9000000000000.
 No side view instant center calculated.
 
 [1027]
 Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
-  Warning flag            =    674
-  Current simulation time =    2.88379
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.8900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.8900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.9000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  2.9000000000000.
-No side view instant center calculated.
+  Warning flag            =    629
+  Current simulation time =    2.90871
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -3709,6 +3709,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.1000000000000.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    192
+  Current simulation time =    3.10868
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -3920,152 +3927,152 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.3100000000000.
 No side view instant center calculated.
 
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3600000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3700000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3800000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.3900000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4000000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4100000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4200000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4300000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4400000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4500000000000.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  3.4500000000000.
-No side view instant center calculated.
-
 [1027]
 Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
-  Warning flag            =    151
-  Current simulation time =    3.45001
+  Warning flag            =    656
+  Current simulation time =    3.31001
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3600000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3700000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3800000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.3900000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4000000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4100000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4200000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4300000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4400000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4500000000000.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  3.4500000000000.
+No side view instant center calculated.
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -4227,13 +4234,6 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.6100000000000.
 No side view instant center calculated.
 
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    760
-  Current simulation time =    3.61905
-
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.6200000000000.
@@ -4263,13 +4263,6 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.6400000000000.
 No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    682
-  Current simulation time =    3.64766
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -4401,6 +4394,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.7700000000000.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    166
+  Current simulation time =    3.77928
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.7800000000000.
@@ -4460,6 +4460,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.8300000000000.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    144
+  Current simulation time =    3.83276
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -4591,13 +4598,6 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.9600000000000.
 No side view instant center calculated.
 
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    147
-  Current simulation time =    3.96487
-
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  3.9700000000000.
@@ -4668,13 +4668,6 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.0300000000000.
 No side view instant center calculated.
 
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    742
-  Current simulation time =    4.03140
-
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.0400000000000.
@@ -4735,13 +4728,6 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.0900000000000.
 No side view instant center calculated.
 
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    632
-  Current simulation time =    4.09548
-
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.1000000000000.
@@ -4751,6 +4737,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.1000000000000.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    812
+  Current simulation time =    4.10868
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -5572,6 +5565,13 @@ Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.9199999999999.
 No side view instant center calculated.
 
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    142
+  Current simulation time =    4.92143
+
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.9299999999999.
@@ -5650,54 +5650,54 @@ No side view instant center calculated.
 [1467]
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  4.9999999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0099999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0099999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0199999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0199999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0299999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0299999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rl", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0399999999999.
-No side view instant center calculated.
-
-[1467]
-Warning from suspension element "Susp_rr", type "MACPHERSON".
-Instant axis does not intersect ZX plane at Time =  5.0399999999999.
 No side view instant center calculated.
 
 [1027]
 Warning from Sparse matrix solution package.
 Matrix decomposition failed. Solver will recreate symbolic factorization
 and try decomposition of matrix again.
-  Warning flag            =    144
-  Current simulation time =    5.04642
+  Warning flag            =    145
+  Current simulation time =    5.00099
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0099999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0099999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0199999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0199999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0299999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0299999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rl", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0399999999999.
+No side view instant center calculated.
+
+[1467]
+Warning from suspension element "Susp_rr", type "MACPHERSON".
+Instant axis does not intersect ZX plane at Time =  5.0399999999999.
+No side view instant center calculated.
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -5708,6 +5708,13 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  5.0499999999999.
 No side view instant center calculated.
+
+[1027]
+Warning from Sparse matrix solution package.
+Matrix decomposition failed. Solver will recreate symbolic factorization
+and try decomposition of matrix again.
+  Warning flag            =    704
+  Current simulation time =    5.05198
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -5888,13 +5895,6 @@ No side view instant center calculated.
 Warning from suspension element "Susp_rr", type "MACPHERSON".
 Instant axis does not intersect ZX plane at Time =  5.2299999999999.
 No side view instant center calculated.
-
-[1027]
-Warning from Sparse matrix solution package.
-Matrix decomposition failed. Solver will recreate symbolic factorization
-and try decomposition of matrix again.
-  Warning flag            =    179
-  Current simulation time =    5.23815
 
 [1467]
 Warning from suspension element "Susp_rl", type "MACPHERSON".
@@ -6684,18 +6684,18 @@ The number of symbolic factorizations of BDF Jacobian matrix =                  
 
 [1441]
 Final integrator statistics:
-  Number of steps                 =                45783
-  Number of f-s                   =               290032
-  Number of j-s                   =                 1477
-  Ratio of f-s/steps              =  6.3349278116331
-  Ratio of j-s/steps              = 0.32260882860450E-01
+  Number of steps                 =                49981
+  Number of f-s                   =               318177
+  Number of j-s                   =                 1517
+  Ratio of f-s/steps              =  6.3659590644445
+  Ratio of j-s/steps              = 0.30351533582761E-01
   Current time                    =  6.0000000000000
-  Total velocity computations     =                  201
-  Total position computations     =                  201
-Average Integration Order =   1.015027411921    
-Average Step Size         =  0.1310530109429E-03
+  Total velocity computations     =                  202
+  Total position computations     =                  202
+Average Integration Order =   1.010984173986    
+Average Step Size         =  0.1200456173346E-03
 
 Userdef was internal
 
-    Total elapsed CPU time:   55.41700    
-    Total clock time:         55
+    Total elapsed CPU time:   58.79500    
+    Total clock time:         59
