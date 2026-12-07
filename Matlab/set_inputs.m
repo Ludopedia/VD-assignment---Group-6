@@ -13,7 +13,7 @@ inputs.time = (0:inputs.dt:6);
 % torque, ...)
 
 % Wheel Torque:
-inputs.T = ones(2, length(inputs.time))*200;
+inputs.T = ones(2, length(inputs.time))*100;
 
 
 % Inclination of road:
@@ -22,5 +22,8 @@ inputs.inclin_angle = 0*pi/180; % [rad]
 % Steering angle:
 % inputs.delta = ones(size(inputs.time))*pi/12;
 inputs.delta = GetInputSignal(inputs.dt, vehicle_param.ratio);
+
+%Initial velocity
+inputs.V_ini = 15; %[m/s]
 
 end

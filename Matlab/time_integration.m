@@ -14,9 +14,19 @@ function [X, data] = time_integration(vehicle_param, inputs)
 
 % Initialize state-space vector:
 X  = zeros(vehicle_param.n_dofs*2, length(inputs.time));
-X(8,1) = 15;
+X(8,1) = inputs.V_ini;
+
+X(11,1) = inputs.V_ini/vehicle_param.r_w;
+X(12,1) = X(11,1);
+X(13,1) = X(11,1);
+X(14,1) = X(11,1);
+
 dX = zeros(vehicle_param.n_dofs*2, length(inputs.time));
-dX(1,1) = 15;
+dX(1,1) = inputs.V_ini;
+dX(11,1) = inputs.V_ini/vehicle_param.r_w;
+dX(12,1) = dX(11,1);
+dX(13,1) = dX(11,1);
+dX(14,1) = dX(11,1);
 
 % Create waitbar to track simulation progress:
 wbar = waitbar(0,'Simulation running. Please wait...');

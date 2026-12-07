@@ -11,6 +11,10 @@ clc
 close all
 clear all
 
+projectRoot = fileparts(mfilename('fullpath'));     % folder where this script is stored
+addpath(genpath(projectRoot));                      % add that folder and all subfolders to the path
+
+
 %% Define vehicle parameters:
 vehicle_param = set_vehicle_param;
 

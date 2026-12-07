@@ -129,27 +129,107 @@ plot(inputs.time, energy, 'linewidth', 2);
 axis tight, xlabel('t [s]'), ylabel('Energy [J]');
 
 %% Longitudinal velocity comparison
-delta_SteeringWheel = inputs.delta / vehicle_param.ratio
 
+delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
+
+% Extract time signal and velocity from Simcenter NX
+Input = readmatrix('xvelocity_1634.csv');
+t_sim = Input(:, 1);
+V_sim = Input(:, 2)/1000;
 
 figure('Name','Longitudinal Velocity and Steering Angle')
-
+hold on;
 % Left axis: Longitudinal velocity
 yyaxis left
 plot(inputs.time(1:end-1), data(:,21), 'b', 'LineWidth', 2);
+hold on;
+plot(t_sim, V_sim, 'g', 'LineWidth', 2);
+
 ylabel('Longitudinal velocity [m/s]');
 ylim padded
 
 % Right axis: Steering angle
 yyaxis right
-plot(inputs.time(1:end-1), rad2deg(delta_SteeringWheel(1,1:end-1)), 'r--', 'LineWidth', 2);
+plot(inputs.time(1:end-1), rad2deg(delta_SteeringWheel(1,1:end-1)), ...
+    'r', 'LineWidth', 2);
+
 ylabel('Steering angle [deg]');
+
+% General formatting
+xlabel('Time [s]');
+title('Longitudinal Velocity and Steering Angle');
+legend('Longitudinal velocity MATLAB', ...
+       'Longitudinal velocity Simcenter', ...
+       'Steering angle', ...
+       'Location', 'best');
+
+grid on;
+axis tight
+
+
+%% Lateral velocity comparison
+
+delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
+
+% Extract time signal and velocity from Simcenter NX
+Input = readmatrix('xvelocity_1609.csv');
+t_sim = Input(:, 1);
+V_sim = Input(:, 2)/1000;
+
+figure('Name','Longitudinal Velocity and Steering Angle')
+hold on;
+% Left axis: Lateral velocity
+yyaxis left
+plot(inputs.time(1:end-1), data(:,22), 'b', 'LineWidth', 2);
+hold on;
+plot(t_sim, V_sim, 'g', 'LineWidth', 2);
+
+ylabel('Lateral velocity [m/s]');
+ylim padded
+
+% Right axis: Steering angle
+yyaxis right
+plot(inputs.time(1:end-1), rad2deg(delta_SteeringWheel(1,1:end-1)), ...
+    'r', 'LineWidth', 2);
+
+ylabel('Steering angle [deg]');
+
+% General formatting
+xlabel('Time [s]');
+title('Lateral Velocity and Steering Angle');
+legend('Lateral velocity MATLAB', ...
+       'Lateral velocity Simcenter', ...
+       'Steering angle', ...
+       'Location', 'best');
+
+grid on;
+axis tight
+
+
+%% Trajectory 
+
+% Extract time signal and velocity from Simcenter NX
+Input = readmatrix('xvelocity_1633.csv');
+X_sim = Input(:, 1)/1000;
+Y_sim = Input(:, 2)/1000;
+
+figure('Name','Glogal Trajectory')
+hold on;
+% Left axis: Longitudinal velocity
+yyaxis left
+plot(X(1,1:end-1), X(2,1:end-1), 'b', 'LineWidth', 2);
+hold on;
+plot(X_sim, Y_sim, 'g', 'LineWidth', 2);
+
+ylabel('Longitudinal velocity [m/s]');
 ylim padded
 
 % General formatting
-axis tight
 xlabel('Time [s]');
-title('Longitudinal Velocity and Steering Angle');
-legend('Longitudinal velocity', 'Steering angle', 'Location', 'best');
+title('Global Trajectory');
+legend('MATLAB', ...
+       'Simcenter', ...
+       'Location', 'best');
+
 grid on;
-end
+axis tight
