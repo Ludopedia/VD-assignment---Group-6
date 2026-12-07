@@ -128,4 +128,10 @@ figure
 plot(inputs.time, energy, 'linewidth', 2);
 axis tight, xlabel('t [s]'), ylabel('Energy [J]');
 
+%% Longitudinal velocity comparison
+figure('Name','Longitudinal Velocity Comparison')
+plot(inputs.time(1:end-1), data(:,13), 'linewidth', 2);
+hold on;
+plot(inputs.time(1:end-1), data(:,14), 'linewidth', 2);
+hold on;
 end
