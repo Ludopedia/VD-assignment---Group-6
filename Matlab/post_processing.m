@@ -129,9 +129,27 @@ plot(inputs.time, energy, 'linewidth', 2);
 axis tight, xlabel('t [s]'), ylabel('Energy [J]');
 
 %% Longitudinal velocity comparison
-figure('Name','Longitudinal Velocity Comparison')
-plot(inputs.time(1:end-1), data(:,13), 'linewidth', 2);
-hold on;
-plot(inputs.time(1:end-1), data(:,14), 'linewidth', 2);
-hold on;
+delta_SteeringWheel = inputs.delta / vehicle_param.ratio
+
+
+figure('Name','Longitudinal Velocity and Steering Angle')
+
+% Left axis: Longitudinal velocity
+yyaxis left
+plot(inputs.time(1:end-1), data(:,21), 'b', 'LineWidth', 2);
+ylabel('Longitudinal velocity [m/s]');
+ylim padded
+
+% Right axis: Steering angle
+yyaxis right
+plot(inputs.time(1:end-1), rad2deg(delta_SteeringWheel(1,1:end-1)), 'r--', 'LineWidth', 2);
+ylabel('Steering angle [deg]');
+ylim padded
+
+% General formatting
+axis tight
+xlabel('Time [s]');
+title('Longitudinal Velocity and Steering Angle');
+legend('Longitudinal velocity', 'Steering angle', 'Location', 'best');
+grid on;
 end

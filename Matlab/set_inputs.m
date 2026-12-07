@@ -5,7 +5,7 @@ function inputs = set_inputs(vehicle_param)
 %
 
 % Obligatory time information:
-inputs.dt = 0.002;
+inputs.dt = 0.001;
 inputs.time = (0:inputs.dt:6);
 
 

@@ -105,4 +105,5 @@ data(17, 1) = V_fr(3); % Lateral slip angle front right tire
 data(18, 1) = V_fl(3); % Lateral slip angle front left tire
 data(19, 1) = V_rr(3); % Lateral slip angle rear right tire
 data(20, 1) = V_rl(3); % Lateral slip angle rear left tire
+data(21, 1) = V_long;  %longitudinal velocity
 end
