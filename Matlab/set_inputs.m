@@ -6,7 +6,7 @@ function inputs = set_inputs(vehicle_param)
 
 % Obligatory time information:
 inputs.dt = 0.001;
-inputs.time = (0:inputs.dt:15);
+inputs.time = (0:inputs.dt:6);
 
 
 % Other inputs are dependent on the model used. (eg. steering angle, engine
