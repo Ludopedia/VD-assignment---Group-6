@@ -107,4 +107,7 @@ data(19, 1) = V_rr(3); % Lateral slip angle rear right tire
 data(20, 1) = V_rl(3); % Lateral slip angle rear left tire
 data(21, 1) = V_long;  %longitudinal velocity
 data(22, 1) = V_lat;   % Lateral velocity
+data(23, 1) = a_x_local;   % local longitudinal acceleration [m/s^2]
+data(24, 1) = a_y_local;   % local lateral acceleration [m/s^2]
+data(25, 1) = dphidt;      % yaw rate [rad/s]
 end

@@ -174,7 +174,7 @@ delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
 % Extract time signal and velocity from Simcenter NX
 InputY = readmatrix('y_velocity_1609.csv');
 t_sim = InputY(:, 1);
-V_sim = InputY(:, 2)/1000;
+V_sim = -InputY(:, 2)/1000;
 
 figure('Name','Lateral Velocity and Steering Angle')
 hold on;
@@ -233,3 +233,43 @@ legend('MATLAB', ...
 
 grid on;
 axis tight
+%% Acceleration vs. friction limit
+g   = 9.81;
+t   = inputs.time(1:end-1);
+ax  = data(:,23);
+ay  = data(:,24);
+r   = data(:,25);
+u   = data(:,21);
+del = inputs.delta(1,1:end-1).';
+
+% Demanded lateral acceleration (linear bicycle model, steady state)
+Caf = 2*vehicle_param.Cy_f;   Car = 2*vehicle_param.Cy_r;
+L   = vehicle_param.a + vehicle_param.b;
+K   = vehicle_param.M/L*(vehicle_param.b/Caf - vehicle_param.a/Car);
+ay_dem = u.^2 .* del ./ (L + K*u.^2);
+
+figure('Name','Acceleration vs friction limit')
+plot(t, ay, 'b', 'LineWidth', 2); hold on
+plot(t, hypot(ax, ay), 'k', 'LineWidth', 1.5)
+plot(t, ay_dem, 'm--', 'LineWidth', 1.5)
+plot(t, u.*r, 'c:', 'LineWidth', 1.5)
+yline( vehicle_param.mu*g, 'r', 'LineWidth', 1.5)
+yline(-vehicle_param.mu*g, 'r', 'LineWidth', 1.5)
+grid on, xlabel('Time [s]'), ylabel('Acceleration [m/s^2]')
+legend('a_y achieved', '|a| total', 'a_y demanded (linear)', 'u\cdotr', ...
+       '\pm\mu g', 'Location', 'best')
+title('Lateral acceleration vs. friction limit')
+
+%% Tyre utilisation (friction circle)
+eta = [hypot(data(:,5), data(:,9 ))./(vehicle_param.mu*data(:,1)), ...  % FR
+       hypot(data(:,6), data(:,10))./(vehicle_param.mu*data(:,2)), ...  % FL
+       hypot(data(:,7), data(:,11))./(vehicle_param.mu*data(:,3)), ...  % RR
+       hypot(data(:,8), data(:,12))./(vehicle_param.mu*data(:,4))];     % RL
+
+figure('Name','Tyre utilisation')
+plot(t, eta, 'LineWidth', 1.5); hold on
+yline(1, 'r--', 'Friction limit', 'LineWidth', 1.5)
+grid on, xlabel('Time [s]'), ylabel('\eta = |F| / (\mu F_n) [-]')
+legend('FR', 'FL', 'RR', 'RL', 'Location', 'best')
+title('Tyre force utilisation')
+end
