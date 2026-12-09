@@ -23,7 +23,7 @@ dX(1:vehicle_param.n_dofs) = X(vehicle_param.n_dofs+1:end);
 % Projections of the velocities:
 phi = X(3);
 dphidt = X(vehicle_param.n_dofs+3);
-steer_angle = inputs.delta(k);
+
 
 V_long =  X(8)*cos(phi) + X(9)*sin(phi); %velocities in xyz -> x'y'
 V_lat  = -X(8)*sin(phi) + X(9)*cos(phi);

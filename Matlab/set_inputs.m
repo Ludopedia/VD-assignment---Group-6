@@ -13,8 +13,9 @@ inputs.time = (0:inputs.dt:6);
 % torque, ...)
 
 % Wheel Torque:
-inputs.T = ones(2, length(inputs.time))*100;
-
+% inputs.T = ones(2, length(inputs.time))*100;
+inputs.T = [zeros(1, numel(inputs.time));
+            200*ones(1, numel(inputs.time))];  % row 1 = front axle, row 2 = rear axle
 
 % Inclination of road:
 inputs.inclin_angle = 0*pi/180; % [rad]
