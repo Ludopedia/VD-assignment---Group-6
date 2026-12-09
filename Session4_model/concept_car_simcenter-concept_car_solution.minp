@@ -4494,7 +4494,7 @@ NONE
 NONE                                                                            
 7.0000000000000E-01 3.1800000000000E+03 3.3750000000000E+02 RIGHT_REAR          
 VEHICLE  CVEHICLE1                                                              
-ISO                                                                             
+SAE                                                                             
 BODY5                                                                           
 HIEROBJECT103                                                                   
 0.000000000000E+00  0.000000000000E+00  1.0000000000000E+00                     
