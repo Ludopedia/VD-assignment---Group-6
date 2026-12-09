@@ -133,9 +133,9 @@ axis tight, xlabel('t [s]'), ylabel('Energy [J]');
 delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
 
 % Extract time signal and velocity from Simcenter NX
-Input = readmatrix('xvelocity_1634.csv');
-t_sim = Input(:, 1);
-V_sim = Input(:, 2)/1000;
+InputX = readmatrix('xvelocity_1634.csv');
+t_sim = InputX(:, 1);
+V_sim = InputX(:, 2)/1000;
 
 figure('Name','Longitudinal Velocity and Steering Angle')
 hold on;
@@ -172,11 +172,11 @@ axis tight
 delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
 
 % Extract time signal and velocity from Simcenter NX
-Input = readmatrix('xvelocity_1609.csv');
-t_sim = Input(:, 1);
-V_sim = Input(:, 2)/1000;
+InputY = readmatrix('y_velocity_1609.csv');
+t_sim = InputY(:, 1);
+V_sim = InputY(:, 2)/1000;
 
-figure('Name','Longitudinal Velocity and Steering Angle')
+figure('Name','Lateral Velocity and Steering Angle')
 hold on;
 % Left axis: Lateral velocity
 yyaxis left
@@ -209,9 +209,9 @@ axis tight
 %% Trajectory 
 
 % Extract time signal and velocity from Simcenter NX
-Input = readmatrix('xvelocity_1633.csv');
-X_sim = Input(:, 1)/1000;
-Y_sim = Input(:, 2)/1000;
+InputT = readmatrix('XY_trajectory_1609.csv');
+X_sim = -InputT(:, 1)/1000;
+Y_sim = InputT(:, 2)/1000;
 
 figure('Name','Glogal Trajectory')
 hold on;
@@ -221,11 +221,11 @@ plot(X(1,1:end-1), X(2,1:end-1), 'b', 'LineWidth', 2);
 hold on;
 plot(X_sim, Y_sim, 'g', 'LineWidth', 2);
 
-ylabel('Longitudinal velocity [m/s]');
+ylabel('Y [m]');
 ylim padded
 
 % General formatting
-xlabel('Time [s]');
+xlabel('X [m]');
 title('Global Trajectory');
 legend('MATLAB', ...
        'Simcenter', ...
