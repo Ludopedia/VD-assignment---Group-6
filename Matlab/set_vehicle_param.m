@@ -7,7 +7,7 @@ function vehicle_param = set_vehicle_param()
 vehicle_param.n_dofs = 7;
 
 % Different simulation cases
-vehicle_param.TV = true;
+vehicle_param.TV = false;
 vehicle_param.RL = false;
 
 % Define additional system parameters:
