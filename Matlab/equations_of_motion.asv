@@ -58,6 +58,28 @@ Fn_rl = Fn_r/2 - vehicle_param.M*a_y_local_old*vehicle_param.h/vehicle_param.tr*
 [F_rr] = tyre_model_Dugoff(Fn_rr, V_rr(3), s_rr, vehicle_param.mu, vehicle_param.Cx_r, vehicle_param.Cy_r, sign_Fx_rr);
 [F_rl] = tyre_model_Dugoff(Fn_rl, V_rl(3), s_rl, vehicle_param.mu, vehicle_param.Cx_r, vehicle_param.Cy_r, sign_Fx_rl);
 
+%% Torque Vectoring
+
+
+
+% Bepaal de basis torque (bijv. 200 Nm totaal, dus 100 per wiel)
+T_base = inputs.T(2,k)/2; 
+
+% Stel een gain in (K_tv). Begin met een kleine waarde, bijv. 300 tot 500.
+K_tv = 400; 
+
+% Stuurhoek op dat tijdstip (let op: dit is de hoek bij de wielen, in radialen)
+delta = inputs.delta(k); 
+
+% Bereken de torque per wiel
+% Als delta positief is (bocht naar links), krijgt rechts meer torque
+inputs.T_rl(k) = T_base - K_tv * delta; 
+inputs.T_rr(k) = T_base + K_tv * delta;
+
+% Zorg ervoor dat je geen negatieve torque krijgt als je niet wilt remmen
+% (Tenzij je actief wilt remmen op het binnenwiel, wat ook mag!)
+inputs.T_rl(k) = max(0, inputs.T_rl(k)); 
+inputs.T_rr(k) = max(0, inputs.T_rr(k));
 %% Acceleration is determined from the force-equilibrium of the system
 F_fr_local = zeros(2, 1);
 F_fr_local(1) = F_fr(1)*cos(delta) - F_fr(2)*sin(delta); % Longitudinal projection
@@ -107,4 +129,7 @@ data(19, 1) = V_rr(3); % Lateral slip angle rear right tire
 data(20, 1) = V_rl(3); % Lateral slip angle rear left tire
 data(21, 1) = V_long;  %longitudinal velocity
 data(22, 1) = V_lat;   % Lateral velocity
+data(23, 1) = a_x_local;   % local longitudinal acceleration [m/s^2]
+data(24, 1) = a_y_local;   % local lateral acceleration [m/s^2]
+data(25, 1) = dphidt;      % yaw rate [rad/s]
 end

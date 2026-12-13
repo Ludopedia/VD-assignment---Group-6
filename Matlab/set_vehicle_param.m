@@ -2,10 +2,13 @@ function vehicle_param = set_vehicle_param()
 %
 % This function is for defining the vehicle parameters in a structure
 % 'vehicle_param'. 
-%
 
 % Set number of degrees-of-freedom for the model:
 vehicle_param.n_dofs = 7;
+
+% Different simulation cases
+vehicle_param.TV = true;
+vehicle_param.RL = false;
 
 % Define additional system parameters:
 vehicle_param.M = 1500; % vehicle mass [kg]
@@ -35,5 +38,6 @@ vehicle_param.tf = 1.8; % Track width of the front axle [m]
 vehicle_param.tr = 1.8; % Track width of the rear axle [m]
 
 vehicle_param.ratio = 2/3; % steering ratio
+vehicle_param.K_tv = 200;
 
 end

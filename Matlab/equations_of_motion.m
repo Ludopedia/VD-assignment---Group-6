@@ -58,6 +58,28 @@ Fn_rl = Fn_r/2 - vehicle_param.M*a_y_local_old*vehicle_param.h/vehicle_param.tr*
 [F_rr] = tyre_model_Dugoff(Fn_rr, V_rr(3), s_rr, vehicle_param.mu, vehicle_param.Cx_r, vehicle_param.Cy_r, sign_Fx_rr);
 [F_rl] = tyre_model_Dugoff(Fn_rl, V_rl(3), s_rl, vehicle_param.mu, vehicle_param.Cx_r, vehicle_param.Cy_r, sign_Fx_rl);
 
+%% Torque Vectoring
+
+% Bepaal de basis torque (bijv. 200 Nm totaal, dus 100 per wiel)
+T_base = inputs.T(2,k)/2; 
+
+
+if vehicle_param.TV
+    % Stel een gain in (K_tv). Begin met een kleine waarde, bijv. 300 tot 500.
+    K_tv = vehicle_param.K_tv;
+else
+    K_tv = 0;
+end
+
+% Bereken de torque per wiel
+% Als delta positief is (bocht naar links), krijgt rechts meer torque
+T_rl = T_base - K_tv * delta; 
+T_rr = T_base + K_tv * delta;
+
+% Zorg ervoor dat je geen negatieve torque krijgt als je niet wilt remmen
+% (Tenzij je actief wilt remmen op het binnenwiel, wat ook mag!)
+T_rl = max(0, T_rl); 
+T_rr = max(0, T_rr);
 %% Acceleration is determined from the force-equilibrium of the system
 F_fr_local = zeros(2, 1);
 F_fr_local(1) = F_fr(1)*cos(delta) - F_fr(2)*sin(delta); % Longitudinal projection
@@ -80,8 +102,8 @@ dX(dofs+3) = ((F_fr_local(2) + F_fl_local(2))*vehicle_param.a ...
             + (F_rr(1) - F_rl(1))*vehicle_param.tr/2) / vehicle_param.Izz;
 dX(dofs+4)  = (inputs.T(1, k)/2 - F_fr(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_fr_dotdot
 dX(dofs+5)  = (inputs.T(1, k)/2 - F_fl(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_fl_dotdot
-dX(dofs+6) = (inputs.T(2, k)/2 - F_rr(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rr_dotdot
-dX(dofs+7) = (inputs.T(2, k)/2 - F_rl(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rl_dotdot
+dX(dofs+6) = (T_rr - F_rr(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rr_dotdot
+dX(dofs+7) = (T_rl - F_rl(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rl_dotdot
 
 
 %% Additional interesting data can be stored in data:
