@@ -11,13 +11,16 @@ function    [dX, data] = equations_of_motion(vehicle_param, inputs, X, dX_old, k
 % X = [x, y, phi, phi_fr, phi_fl, phi_rr, phi_rl, x_dot, y_dot, phi_dot, omega_fr, omega_fl, omega_rr, omega_rl]
 
 %% Initialize dX:
-dX = zeros(vehicle_param.n_dofs*2,1);
+% dX = zeros(vehicle_param.n_dofs*2,1);
 
 dofs = vehicle_param.n_dofs;
+dX = zeros(2*dofs + vehicle_param.n_tyre_states,1);
 g = 9.81;
 delta = inputs.delta(k);
 %% Velocity equals the velocity from the previous time-step:
-dX(1:vehicle_param.n_dofs) = X(vehicle_param.n_dofs+1:end);
+% dX(1:dofs) = X(dofs+1:end); %no relax. length
+dX(1:dofs) = X(dofs+1:dofs*2); % with relax. length
+
 
 %% Add intermediate calculations to determine necessary forces (eg. tyre-forces)
 % Projections of the velocities:
@@ -57,6 +60,26 @@ Fn_rl = Fn_r/2 - vehicle_param.M*a_y_local_old*vehicle_param.h/vehicle_param.tr*
 [F_fl] = tyre_model_Dugoff(Fn_fl, V_fl(3), s_fl, vehicle_param.mu, vehicle_param.Cx_f, vehicle_param.Cy_f, sign_Fx_fl);
 [F_rr] = tyre_model_Dugoff(Fn_rr, V_rr(3), s_rr, vehicle_param.mu, vehicle_param.Cx_r, vehicle_param.Cy_r, sign_Fx_rr);
 [F_rl] = tyre_model_Dugoff(Fn_rl, V_rl(3), s_rl, vehicle_param.mu, vehicle_param.Cx_r, vehicle_param.Cy_r, sign_Fx_rl);
+
+%% Relaxation length: first-order lag on the tyre forces
+% Steady-state (target) tyre forces from Dugoff: [Fx; Fy] per tyre
+% Steady-state (target) tyre forces from Dugoff: [Fx; Fy] per tyre
+F_ss = [reshape(F_fr(1:2), 2, 1);
+        reshape(F_fl(1:2), 2, 1);
+        reshape(F_rr(1:2), 2, 1);
+        reshape(F_rl(1:2), 2, 1)];                    % 8x1          % 8x1
+
+idx = 2*dofs + (1:8);                                 % indices of tyre-force states
+if vehicle_param.relax
+    F_tr  = X(idx);                                   % transient (lagged) forces
+    Vx    = abs([V_fr(1); V_fr(1); V_fl(1); V_fl(1); ...
+                 V_rr(1); V_rr(1); V_rl(1); V_rl(1)]);
+    sigma = repmat([vehicle_param.sigma_x; vehicle_param.sigma_y], 4, 1);
+    dX(idx) = Vx ./ sigma .* (F_ss - F_tr);           % sigma/|Vx| * dF/dt = F* - F
+    % Use the lagged forces in the equations of motion
+    F_fr = F_tr(1:2);  F_fl = F_tr(3:4);
+    F_rr = F_tr(5:6);  F_rl = F_tr(7:8);
+end
 
 %% Torque Vectoring
 
@@ -132,4 +155,5 @@ data(22, 1) = V_lat;   % Lateral velocity
 data(23, 1) = a_x_local;   % local longitudinal acceleration [m/s^2]
 data(24, 1) = a_y_local;   % local lateral acceleration [m/s^2]
 data(25, 1) = dphidt;      % yaw rate [rad/s]
+data(26:33, 1) = F_ss;     % steady-state target forces [Fx_fr Fy_fr Fx_fl Fy_fl Fx_rr Fy_rr Fx_rl Fy_rl]
 end

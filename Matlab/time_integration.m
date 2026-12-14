@@ -13,7 +13,8 @@ function [X, data] = time_integration(vehicle_param, inputs)
 % given inputs with a FORWARD EULER INTEGRATION. 
 
 % Initialize state-space vector:
-X  = zeros(vehicle_param.n_dofs*2, length(inputs.time));
+n_states = 2*vehicle_param.n_dofs + vehicle_param.n_tyre_states;   % 14 + 8 = 22 relaxation 
+X  = zeros(n_states, length(inputs.time));
 X(8,1) = inputs.V_ini;
 
 X(11,1) = inputs.V_ini/vehicle_param.r_w;
@@ -21,7 +22,7 @@ X(12,1) = X(11,1);
 X(13,1) = X(11,1);
 X(14,1) = X(11,1);
 
-dX = zeros(vehicle_param.n_dofs*2, length(inputs.time));
+dX = zeros(n_states, length(inputs.time));
 dX(1,1) = inputs.V_ini;
 dX(11,1) = inputs.V_ini/vehicle_param.r_w;
 dX(12,1) = dX(11,1);

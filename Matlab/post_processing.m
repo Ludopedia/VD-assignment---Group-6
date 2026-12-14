@@ -272,4 +272,9 @@ yline(1, 'r--', 'Friction limit', 'LineWidth', 1.5)
 grid on, xlabel('Time [s]'), ylabel('\eta = |F| / (\mu F_n) [-]')
 legend('FR', 'FL', 'RR', 'RL', 'Location', 'best')
 title('Tyre force utilisation')
+
+vG = data(:,22);  r = data(:,25);  t = inputs.time(1:end-1);
+figure; plot(t, vG, t, vG + vehicle_param.a*r, t, vG - vehicle_param.b*r, 'LineWidth', 1.5)
+hold on; plot(t_sim, V_sim, 'g--', 'LineWidth', 1.5)
+legend('COG', 'Front axle', 'Rear axle', 'Simcenter'); grid on
 end

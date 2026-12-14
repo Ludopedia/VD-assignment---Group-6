@@ -11,13 +11,16 @@ function    [dX, data] = equations_of_motion(vehicle_param, inputs, X, dX_old, k
 % X = [x, y, phi, phi_fr, phi_fl, phi_rr, phi_rl, x_dot, y_dot, phi_dot, omega_fr, omega_fl, omega_rr, omega_rl]
 
 %% Initialize dX:
-dX = zeros(vehicle_param.n_dofs*2,1);
+% dX = zeros(vehicle_param.n_dofs*2,1);
 
 dofs = vehicle_param.n_dofs;
+dX = zeros(2*dofs + vehicle_param.n_tyre_states,1);
 g = 9.81;
 delta = inputs.delta(k);
 %% Velocity equals the velocity from the previous time-step:
-dX(1:vehicle_param.n_dofs) = X(vehicle_param.n_dofs+1:end);
+% dX(1:dofs) = X(dofs+1:end); %no relax. length
+dX(1:dofs) = X(dofs+1:dofs*2); % with relax. length
+
 
 %% Add intermediate calculations to determine necessary forces (eg. tyre-forces)
 % Projections of the velocities:
@@ -60,26 +63,26 @@ Fn_rl = Fn_r/2 - vehicle_param.M*a_y_local_old*vehicle_param.h/vehicle_param.tr*
 
 %% Torque Vectoring
 
-
-
 % Bepaal de basis torque (bijv. 200 Nm totaal, dus 100 per wiel)
 T_base = inputs.T(2,k)/2; 
 
-% Stel een gain in (K_tv). Begin met een kleine waarde, bijv. 300 tot 500.
-K_tv = 400; 
 
-% Stuurhoek op dat tijdstip (let op: dit is de hoek bij de wielen, in radialen)
-delta = inputs.delta(k); 
+if vehicle_param.TV
+    % Stel een gain in (K_tv). Begin met een kleine waarde, bijv. 300 tot 500.
+    K_tv = vehicle_param.K_tv;
+else
+    K_tv = 0;
+end
 
 % Bereken de torque per wiel
 % Als delta positief is (bocht naar links), krijgt rechts meer torque
-inputs.T_rl(k) = T_base - K_tv * delta; 
-inputs.T_rr(k) = T_base + K_tv * delta;
+T_rl = T_base - K_tv * delta; 
+T_rr = T_base + K_tv * delta;
 
 % Zorg ervoor dat je geen negatieve torque krijgt als je niet wilt remmen
 % (Tenzij je actief wilt remmen op het binnenwiel, wat ook mag!)
-inputs.T_rl(k) = max(0, inputs.T_rl(k)); 
-inputs.T_rr(k) = max(0, inputs.T_rr(k));
+T_rl = max(0, T_rl); 
+T_rr = max(0, T_rr);
 %% Acceleration is determined from the force-equilibrium of the system
 F_fr_local = zeros(2, 1);
 F_fr_local(1) = F_fr(1)*cos(delta) - F_fr(2)*sin(delta); % Longitudinal projection
@@ -102,8 +105,8 @@ dX(dofs+3) = ((F_fr_local(2) + F_fl_local(2))*vehicle_param.a ...
             + (F_rr(1) - F_rl(1))*vehicle_param.tr/2) / vehicle_param.Izz;
 dX(dofs+4)  = (inputs.T(1, k)/2 - F_fr(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_fr_dotdot
 dX(dofs+5)  = (inputs.T(1, k)/2 - F_fl(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_fl_dotdot
-dX(dofs+6) = (inputs.T(2, k)/2 - F_rr(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rr_dotdot
-dX(dofs+7) = (inputs.T(2, k)/2 - F_rl(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rl_dotdot
+dX(dofs+6) = (T_rr - F_rr(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rr_dotdot
+dX(dofs+7) = (T_rl - F_rl(1)*vehicle_param.r_w) / vehicle_param.I_w; %phi_rl_dotdot
 
 
 %% Additional interesting data can be stored in data:
