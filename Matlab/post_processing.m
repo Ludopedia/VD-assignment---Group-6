@@ -133,9 +133,10 @@ axis tight, xlabel('t [s]'), ylabel('Energy [J]');
 delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
 
 % Extract time signal and velocity from Simcenter NX
-InputX = readmatrix('xvelocity_1634.csv');
+InputX = readmatrix('x_velocity_newspring1.csv');
 t_sim = InputX(:, 1);
 V_sim = InputX(:, 2)/1000;
+
 
 figure('Name','Longitudinal Velocity and Steering Angle')
 hold on;
@@ -172,7 +173,7 @@ axis tight
 delta_SteeringWheel = inputs.delta / vehicle_param.ratio;
 
 % Extract time signal and velocity from Simcenter NX
-InputY = readmatrix('y_velocity_1609.csv');
+InputY = readmatrix('y_velocity_newspring.csv');
 t_sim = InputY(:, 1);
 V_sim = -InputY(:, 2)/1000;
 
@@ -209,7 +210,7 @@ axis tight
 %% Trajectory 
 
 % Extract time signal and velocity from Simcenter NX
-InputT = readmatrix('XY_trajectory_1609.csv');
+InputT = readmatrix('XY_trajectory_newspring1.csv');
 X_sim = -InputT(:, 1)/1000;
 Y_sim = InputT(:, 2)/1000;
 
