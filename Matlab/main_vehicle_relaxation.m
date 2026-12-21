@@ -30,15 +30,36 @@ n_cases  = numel(K_tv_values);
 X_all    = cell(1, n_cases);
 data_all = cell(1, n_cases);
 
-for i = 1:n_cases
-    vehicle_param.K_tv = K_tv_values(i);
-    [X_all{i}, data_all{i}] = time_integration(vehicle_param, inputs);
-end
+% for i = 1:n_cases
+%     vehicle_param.K_tv = K_tv_values(i);
+%     [X_all{i}, data_all{i}] = time_integration(vehicle_param, inputs);
+% end
+%% 2. Run with K_tv = 3000: without and with relaxation length
+vehicle_param.TV   = true;
+vehicle_param.K_tv = 3000;                % [Nm/(rad/s)]
 
+vehicle_param.relax = false;
+[X0, data0] = time_integration(vehicle_param, inputs);
+
+vehicle_param.relax = true;
+[X1, data1] = time_integration(vehicle_param, inputs);
+
+%% 3. Post-process
+compare_relaxation_tabs({X0, X1}, {data0, data1}, ...
+                        {'\sigma = 0', '\sigma = 0.5 m'}, vehicle_param, inputs);
+
+fprintf('\nWithout relaxation length:');
+print_tv_scorecard({X0}, {data0}, vehicle_param.K_tv, vehicle_param.dT_max);
+fprintf('\nWith relaxation length (sigma = %.1f m):', vehicle_param.sigma_x);
+print_tv_scorecard({X1}, {data1}, vehicle_param.K_tv, vehicle_param.dT_max);
+
+vehicle_param.relax = false;   % Simcenter export uses the Sec. 2.1 torques
+export_simcenter_torques({data0}, vehicle_param.K_tv, vehicle_param.K_tv, ...
+                         inputs, vehicle_param, projectRoot);
 %% 3. Post-process: plots, scorecard, and Simcenter export
-compare_K_tv(X_all, data_all, K_tv_values, vehicle_param, inputs, target_K);
-print_tv_scorecard(X_all, data_all, K_tv_values, vehicle_param.dT_max);
-export_simcenter_torques(data_all, K_tv_values, target_K, inputs, vehicle_param, projectRoot);
+% compare_K_tv(X_all, data_all, K_tv_values, vehicle_param, inputs, target_K);
+% print_tv_scorecard(X_all, data_all, K_tv_values, vehicle_param.dT_max);
+% export_simcenter_torques(data_all, K_tv_values, target_K, inputs, vehicle_param, projectRoot);
 
 
 %% ================= Local Helper Functions =================
