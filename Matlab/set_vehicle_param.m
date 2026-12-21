@@ -8,10 +8,9 @@ vehicle_param.n_dofs = 7;
 
 % Different simulation cases
 vehicle_param.TV = true;
-vehicle_param.RL = false; 
 
 %% Relaxation lentgh parameters
-vehicle_param.relax   = true;   % switch on/off for the comparison
+vehicle_param.relax   = false;   % switch on/off for the comparison
 vehicle_param.sigma_x = 0.5;    % longitudinal relaxation length [m]
 vehicle_param.sigma_y = 0.5;    % lateral relaxation length [m]
 vehicle_param.n_tyre_states = 8;% extra states 4 real longitudinal slips and 4 real/effective lateral slips
