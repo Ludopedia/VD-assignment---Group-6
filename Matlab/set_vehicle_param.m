@@ -10,10 +10,14 @@ vehicle_param.n_dofs = 7;
 vehicle_param.TV = true;
 
 %% Relaxation lentgh parameters
-vehicle_param.relax   = false;   % switch on/off for the comparison
+vehicle_param.relax   = true;   % switch on/off for the comparison
 vehicle_param.sigma_x = 0.5;    % longitudinal relaxation length [m]
 vehicle_param.sigma_y = 0.5;    % lateral relaxation length [m]
-vehicle_param.n_tyre_states = 8;% extra states 4 real longitudinal slips and 4 real/effective lateral slips
+if vehicle_param.relax
+    vehicle_param.n_tyre_states = 8;% extra states 4 real longitudinal slips and 4 real/effective lateral slips
+else 
+    vehicle_param.n_tyre_states = 0;
+end 
 
 % Define additional system parameters:
 vehicle_param.M = 1500; % vehicle mass [kg]
