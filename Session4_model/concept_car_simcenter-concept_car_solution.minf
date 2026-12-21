@@ -1,4 +1,4 @@
-Input file: C:\Users\claud\VD-assignment---Group-6\Session4_model\concept_car_simcenter-concept_car_solution.minp
+Input file: C:\Users\ludov\Ma - Semester 1\Vehicle Dynamics\Assignment VD - Group 6\Session4_model\concept_car_simcenter-concept_car_solution.minp
 
 Solver running in Simcenter Mode
 
@@ -19,7 +19,7 @@ from the restart file is used for all initial positions and velocities.
 
 Solver: Simcenter 3D Motion Version 2606 (13.0) Jul 28 2026 15:11:57 Intel Release 64bit
 Interface: RC2606P1300RC3 2026-04-09
-Hostname: LAPTOP-A4F13QLR
+Hostname: LUDOVIC_FUCHS
 OS Type: Windows
 Release: 6.2
 Version: Build 9200
@@ -72,9 +72,9 @@ Warning:  The restart time and the model starting time do not agree.
   TIMe from the restart data element      =  20.000000000000
   Nearest time read from the restart file =  20.000000000000
 The simulation will begin at T =  20.000000000000 seconds, the time read
-from the restart file "C:\Users\claud\VD-assignment---Group-6\Session4_model\concept_car_simcenter-touch_down.mrst".
+from the restart file "C:\Users\ludov\Ma - Semester 1\Vehicle Dynamics\Assignment VD - Group 6\Session4_model\concept_car_simcenter-touch_down.mrst".
 
-Restart data read in from "C:\Users\claud\VD-assignment---Group-6\Session4_model\concept_car_simcenter-touch_down.mrst".
+Restart data read in from "C:\Users\ludov\Ma - Semester 1\Vehicle Dynamics\Assignment VD - Group 6\Session4_model\concept_car_simcenter-touch_down.mrst".
 Simulation starting from T =  0.0000000000000    
 
 Options processed by solver:
@@ -6820,5 +6820,5 @@ Average Step Size         =  0.1855804027095E-03
 
 Userdef was internal
 
-    Total elapsed CPU time:   24.77100    
-    Total clock time:         24
+    Total elapsed CPU time:   28.70400    
+    Total clock time:         29

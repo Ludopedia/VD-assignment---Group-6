@@ -72,24 +72,37 @@ function export_simcenter_torques(data_all, K_tv_values, target_K, inputs, vehic
     end
 
     data_dir = fullfile(base_dir, 'data');
-    if ~isfolder(data_dir), mkdir(data_dir); end
+    if ~isfolder(data_dir)
+        mkdir(data_dir);
+    end
 
-    if vehicle_param.relax, relax_str = 'ON'; else, relax_str = 'OFF'; end
-    tag = sprintf('K%g_relax%s', target_K, relax_str);
+    if vehicle_param.relax
+        relax_str = 'ON';
+    else
+        relax_str = 'OFF';
+    end
 
+    % Time vector [0 to 6 s] and rear wheel torques [Nm] padded at final sample
     d_exp = data_all{idx_exp};
-    t_exp = inputs.time(:);
-    T_rr  = [d_exp(:, 35); d_exp(end, 35)];
-    T_rl  = [d_exp(:, 36); d_exp(end, 36)];
+    t_exp = inputs.time(:);                         % 6001x1 [sec]
+    T_rr  = [d_exp(:, 35); d_exp(end, 35)];         % 6001x1 [N-m]
+    T_rl  = [d_exp(:, 36); d_exp(end, 36)];         % 6001x1 [N-m]
 
-    T_table = table(t_exp, T_rr, T_rl, 'VariableNames', {'Time_s', 'T_rr_Nm', 'T_rl_Nm'});
-    writetable(T_table, fullfile(data_dir, sprintf('torque_profile_%s.xlsx', tag)));
-    writetable(T_table, fullfile(data_dir, sprintf('torque_profile_%s.csv',  tag)));
+    header = {'Time (sec)', 'Torque (N-m)'};
 
-    writetable(table(t_exp, T_rr, 'VariableNames', {'Time_s', 'T_rr_Nm'}), ...
-               fullfile(data_dir, sprintf('T_rr_%s.csv', tag)));
-    writetable(table(t_exp, T_rl, 'VariableNames', {'Time_s', 'T_rl_Nm'}), ...
-               fullfile(data_dir, sprintf('T_rl_%s.csv', tag)));
+    file_rr = fullfile(data_dir, sprintf('Torque_RR_K%g_relax%s.xlsx', target_K, relax_str));
+    file_rl = fullfile(data_dir, sprintf('Torque_RL_K%g_relax%s.xlsx', target_K, relax_str));
 
-    fprintf('Exported Simcenter torque profiles (%s) to: %s\n', tag, data_dir);
+    % Remove old files first so 'Sheet1' is not left behind alongside 'Data'
+    if isfile(file_rr), delete(file_rr); end
+    if isfile(file_rl), delete(file_rl); end
+
+    writecell([header; num2cell([t_exp, T_rr])], file_rr, 'Sheet', 'Data');
+    writecell([header; num2cell([t_exp, T_rl])], file_rl, 'Sheet', 'Data');
+
+    fprintf('Exported Simcenter Excel files:\n  %s\n  %s\n', file_rr, file_rl);
+
+    r_ref = [d_exp(:, 34); d_exp(end, 34)];         % 6001x1 [rad/s]
+    writetable(table(t_exp, r_ref, 'VariableNames', {'Time_s', 'r_ref_rad_s'}), ...
+               fullfile(data_dir, sprintf('r_ref_%s.csv', sprintf('K%g_relax%s', target_K, relax_str))));
 end
