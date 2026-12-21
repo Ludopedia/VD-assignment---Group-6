@@ -44,5 +44,7 @@ vehicle_param.tr = 1.8; % Track width of the rear axle [m]
 
 vehicle_param.ratio = 2/3; % steering ratio
 vehicle_param.K_tv = 200;
+vehicle_param.K_us_des  = 0.005;             % desired understeer gradient [s^2/m^2] (0 = neutral steer)
+vehicle_param.dT_max = 250;
 
 end

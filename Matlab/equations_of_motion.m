@@ -81,28 +81,26 @@ if vehicle_param.relax
     F_rr = F_tr(5:6);  F_rl = F_tr(7:8);
 end
 
-%% Torque Vectoring
+%% Torque Vectoring (Closed-loop Yaw-Rate Tracking)
+T_base = inputs.T(2, k) / 2;   % 100 Nm per rear wheel (200 Nm total)
 
-% Bepaal de basis torque (bijv. 200 Nm totaal, dus 100 per wiel)
-T_base = inputs.T(2,k)/2; 
-
+% Reference yaw rate: mildly understeered / neutral bicycle model, friction-bounded
+r_ref_raw = (V_long / (vehicle_param.L + vehicle_param.K_us_des * V_long^2)) * delta;
+r_max     = 0.85 * vehicle_param.mu * g / max(abs(V_long), 1.0);
+r_ref     = sign(r_ref_raw) * min(abs(r_ref_raw), r_max);
 
 if vehicle_param.TV
-    % Stel een gain in (K_tv). Begin met een kleine waarde, bijv. 300 tot 500.
-    K_tv = vehicle_param.K_tv;
+    % K_tv now acts as yaw-rate feedback gain Kp [Nm / (rad/s)]
+    % Typical tuning range: 500 to 2500 Nm/(rad/s)
+    dT_raw = vehicle_param.K_tv * (r_ref - dphidt);
+    dT_max = 250;              % [Nm] symmetric limit (use 100 for active diff, ~250 for dual e-motors)
+    dT     = max(-dT_max, min(dT_max, dT_raw));
 else
-    K_tv = 0;
+    dT = 0;
 end
 
-% Bereken de torque per wiel
-% Als delta positief is (bocht naar links), krijgt rechts meer torque
-T_rl = T_base - K_tv * delta; 
-T_rr = T_base + K_tv * delta;
-
-% Zorg ervoor dat je geen negatieve torque krijgt als je niet wilt remmen
-% (Tenzij je actief wilt remmen op het binnenwiel, wat ook mag!)
-T_rl = max(0, T_rl); 
-T_rr = max(0, T_rr);
+T_rl = T_base - dT;
+T_rr = T_base + dT;            % T_rl + T_rr = 2*T_base = 200 Nm always conserved
 %% Acceleration is determined from the force-equilibrium of the system
 F_fr_local = zeros(2, 1);
 F_fr_local(1) = F_fr(1)*cos(delta) - F_fr(2)*sin(delta); % Longitudinal projection
@@ -156,4 +154,7 @@ data(23, 1) = a_x_local;   % local longitudinal acceleration [m/s^2]
 data(24, 1) = a_y_local;   % local lateral acceleration [m/s^2]
 data(25, 1) = dphidt;      % yaw rate [rad/s]
 data(26:33, 1) = F_ss;     % steady-state target forces [Fx_fr Fy_fr Fx_fl Fy_fl Fx_rr Fy_rr Fx_rl Fy_rl]
+data(34, 1) = r_ref;           % reference yaw rate [rad/s]
+data(35, 1) = T_rr;            % rear right wheel torque [Nm]
+data(36, 1) = T_rl;            % rear left wheel torque [Nm]
 end
