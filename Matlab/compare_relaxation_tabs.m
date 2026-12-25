@@ -164,9 +164,53 @@ ax_yacc.YAxis(1).Color = 'k'; ax_yacc.YAxis(2).Color = c_d;
 xlabel(ax_yacc, 'Time [s]'); xlim(ax_yacc, [t(1), t(end)]);
 legend(ax_yacc, [h, h_del], [case_labels, {'\delta (wheel)'}], ...
        'Location', 'northoutside', 'Orientation', 'horizontal');
+%% Tab 10: Force-slip loop (hysteresis), relaxation case only
+% Without relaxation every point lies on the static Dugoff curve F*(alpha);
+% with relaxation the transient force forms a loop around it, because the
+% force differs depending on whether the slip angle is rising or falling.
+tab_hys = uitab(tg, 'Title', 'Force-Slip Loop', 'BackgroundColor', 'w');
+tl = tiledlayout(tab_hys, 1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
+d1    = data_all{end};
+pairs = {17, 9, 27, 'Front right tyre';  19, 11, 31, 'Rear right tyre'};   % alpha col, F col, F* col
+ax_hys = gobjects(1, 2);
+for p = 1:2
+    ax_hys(p) = nexttile(tl); hold(ax_hys(p), 'on'); grid(ax_hys(p), 'on');
+    alpha = -rad2deg(d1(:, pairs{p,1}));                                    % slip angle (textbook sign)
+    plot(ax_hys(p), alpha, d1(:, pairs{p,3}), 'k-', 'LineWidth', 1.5);      % static Dugoff F*
+    plot(ax_hys(p), alpha, d1(:, pairs{p,2}), '--', 'Color', colors(end,:), 'LineWidth', 1.5);  % transient F
+    xlabel(ax_hys(p), '\alpha [deg]'); ylabel(ax_hys(p), 'F_y [N]'); title(ax_hys(p), pairs{p,4});
+    legend(ax_hys(p), {'Steady state F^*(\alpha)', ['Transient F, ' case_labels{end}]}, 'Location', 'best');
+end
+
+%% Tab 11: Yaw-rate tracking error e = r_ref - r
+tab_err = uitab(tg, 'Title', 'Tracking Error', 'BackgroundColor', 'w');
+ax_err  = axes('Parent', tab_err); hold(ax_err, 'on'); grid(ax_err, 'on');
+h = gobjects(1, n_cases);
+for i = 1:n_cases
+    d = data_all{i};
+    h(i) = plot(ax_err, t, rad2deg(d(:,34) - d(:,25)), styles{i}, 'Color', colors(i,:), 'LineWidth', 1.5);
+end
+yline(ax_err, 0, 'k:', 'HandleVisibility', 'off');
+xlabel(ax_err, 'Time [s]'); ylabel(ax_err, 'r_{ref} - r [deg/s]');
+xlim(ax_err, [t(1), t(end)]);
+legend(ax_err, h, case_labels, 'Location', 'northoutside', 'Orientation', 'horizontal');
+
+%% Tab 12: Difference plots  Delta y = y(relax ON) - y(relax OFF)
+tab_diff = uitab(tg, 'Title', 'Differences', 'BackgroundColor', 'w');
+tl = tiledlayout(tab_diff, 3, 1, 'TileSpacing', 'compact', 'Padding', 'compact');
+d0 = data_all{1};
+q  = {25, '\Delta r [rad/s]'; 24, '\Delta a_y [m/s^2]'; 22, '\Delta v [m/s]'};
+ax_diff = gobjects(1, 3);
+for i = 1:3
+    ax_diff(i) = nexttile(tl);
+    plot(ax_diff(i), t, d1(:, q{i,1}) - d0(:, q{i,1}), 'k', 'LineWidth', 1.4);
+    grid(ax_diff(i), 'on'); ylabel(ax_diff(i), q{i,2}); xlim(ax_diff(i), [t(1), t(end)]);
+end
+xlabel(ax_diff(3), 'Time [s]');
+title(tl, sprintf('Difference (%s) - (%s)', case_labels{end}, case_labels{1}));
 
 %% Synchronize x-axis zooming across all time-history axes
-linkaxes([ax_yaw, ax_phi, ax_trq, ax_br, ax_sr, ax_v, ax_a, ax_fy, ax_fx, ax_yacc], 'x');
+linkaxes([ax_yaw, ax_phi, ax_trq, ax_br, ax_sr, ax_v, ax_a, ax_fy, ax_fx, ax_yacc, ax_err, ax_diff], 'x');
 
 %% Export each tab to ./Images
 tabs_to_export = {tab_traj, '01_global_trajectory'; ...
@@ -177,7 +221,10 @@ tabs_to_export = {tab_traj, '01_global_trajectory'; ...
                   tab_sr,   '06_rear_longitudinal_slip'; ...
                   tab_lat,  '07_lateral_response'; ...
                   tab_F,    '08_tyre_force_buildup'; ...
-                  tab_yacc, '09_yaw_acceleration'};
+                  tab_yacc, '09_yaw_acceleration'; ...
+                  tab_hys,  '10_force_slip_loop'; ...
+                  tab_err,  '11_yaw_rate_tracking_error'; ...
+                  tab_diff, '12_differences'};
 
 for k = 1:size(tabs_to_export, 1)
     tg.SelectedTab = tabs_to_export{k, 1};

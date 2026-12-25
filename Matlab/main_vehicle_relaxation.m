@@ -114,3 +114,7 @@ function export_simcenter_torques(data_all, K_tv_values, target_K, inputs, vehic
 
     fprintf('Exported Simcenter torque profiles (%s) to: %s\n', tag, data_dir);
 end
+
+%% 4. Sensitivity of the TV performance to the relaxation length
+sigma_values = [0, 0.25, 0.5, 1, 2];     % [m], 0 = no relaxation
+sweep_relaxation(sigma_values, vehicle_param, inputs, projectRoot);
