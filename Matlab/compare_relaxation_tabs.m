@@ -164,24 +164,70 @@ ax_yacc.YAxis(1).Color = 'k'; ax_yacc.YAxis(2).Color = c_d;
 xlabel(ax_yacc, 'Time [s]'); xlim(ax_yacc, [t(1), t(end)]);
 legend(ax_yacc, [h, h_del], [case_labels, {'\delta (wheel)'}], ...
        'Location', 'northoutside', 'Orientation', 'horizontal');
-%% Tab 10: Force-slip loop (hysteresis), relaxation case only
-% Without relaxation every point lies on the static Dugoff curve F*(alpha);
-% with relaxation the transient force forms a loop around it, because the
-% force differs depending on whether the slip angle is rising or falling.
+% %% Tab 10: Force-slip loop (hysteresis), relaxation case only
+% % Without relaxation every point lies on the static Dugoff curve F*(alpha);
+% % with relaxation the transient force forms a loop around it, because the
+% % force differs depending on whether the slip angle is rising or falling.
+% tab_hys = uitab(tg, 'Title', 'Force-Slip Loop', 'BackgroundColor', 'w');
+% tl = tiledlayout(tab_hys, 1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
+% d1    = data_all{end};
+% pairs = {17, 9, 27, 'Front right tyre';  19, 11, 31, 'Rear right tyre'};   % alpha col, F col, F* col
+% ax_hys = gobjects(1, 2);
+% for p = 1:2
+%     ax_hys(p) = nexttile(tl); hold(ax_hys(p), 'on'); grid(ax_hys(p), 'on');
+%     alpha = -rad2deg(d1(:, pairs{p,1}));                                    % slip angle (textbook sign)
+%     plot(ax_hys(p), alpha, d1(:, pairs{p,3}), 'k-', 'LineWidth', 1.5);      % static Dugoff F*
+%     plot(ax_hys(p), alpha, d1(:, pairs{p,2}), '--', 'Color', colors(end,:), 'LineWidth', 1.5);  % transient F
+%     xlabel(ax_hys(p), '\alpha [deg]'); ylabel(ax_hys(p), 'F_y [N]'); title(ax_hys(p), pairs{p,4});
+%     legend(ax_hys(p), {'Steady state F^*(\alpha)', ['Transient F, ' case_labels{end}]}, 'Location', 'best');
+% end
+ % Tab 10: Force-slip loop (hysteresis), relaxation case only
+% Top row:    F_y versus slip angle; the transient force is coloured by time
+%             and labelled every 0.5 s, so the direction of travel and the
+%             speed at which the loop is traversed become visible.
+% Bottom row: time histories of the slip angle and of the gap F - F*,
+%             which shows where (in time and in alpha) the lag is largest.
 tab_hys = uitab(tg, 'Title', 'Force-Slip Loop', 'BackgroundColor', 'w');
-tl = tiledlayout(tab_hys, 1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
+tl = tiledlayout(tab_hys, 2, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
 d1    = data_all{end};
 pairs = {17, 9, 27, 'Front right tyre';  19, 11, 31, 'Rear right tyre'};   % alpha col, F col, F* col
-ax_hys = gobjects(1, 2);
+t_mark = 0.5:0.5:4.5;                                    % time labels [s]
+ax_hys  = gobjects(1, 2);
+ax_hyst = gobjects(1, 2);
 for p = 1:2
-    ax_hys(p) = nexttile(tl); hold(ax_hys(p), 'on'); grid(ax_hys(p), 'on');
-    alpha = -rad2deg(d1(:, pairs{p,1}));                                    % slip angle (textbook sign)
-    plot(ax_hys(p), alpha, d1(:, pairs{p,3}), 'k-', 'LineWidth', 1.5);      % static Dugoff F*
-    plot(ax_hys(p), alpha, d1(:, pairs{p,2}), '--', 'Color', colors(end,:), 'LineWidth', 1.5);  % transient F
-    xlabel(ax_hys(p), '\alpha [deg]'); ylabel(ax_hys(p), 'F_y [N]'); title(ax_hys(p), pairs{p,4});
-    legend(ax_hys(p), {'Steady state F^*(\alpha)', ['Transient F, ' case_labels{end}]}, 'Location', 'best');
-end
+    alpha = -rad2deg(d1(:, pairs{p,1}));                 % slip angle (textbook sign) [deg]
+    F     = d1(:, pairs{p,2});                           % transient force
+    Fs    = d1(:, pairs{p,3});                           % steady-state force
 
+    % --- Loop coloured by time
+    ax_hys(p) = nexttile(tl, p); hold(ax_hys(p), 'on'); grid(ax_hys(p), 'on');
+    plot(ax_hys(p), alpha, Fs, 'k-', 'LineWidth', 1.0);
+    scatter(ax_hys(p), alpha, F, 6, t(:), 'filled');
+    colormap(ax_hys(p), turbo); clim(ax_hys(p), [t(1) t(end)]);
+    for tm = t_mark
+        [~, k] = min(abs(t - tm));
+        plot(ax_hys(p), alpha(k), F(k), 'ko', 'MarkerSize', 5, 'MarkerFaceColor', 'w', ...
+             'HandleVisibility', 'off');
+        text(ax_hys(p), alpha(k), F(k), sprintf('  %.1f s', tm), 'FontSize', 8);
+    end
+    xlabel(ax_hys(p), '\alpha [deg]'); ylabel(ax_hys(p), 'F_y [N]'); title(ax_hys(p), pairs{p,4});
+    legend(ax_hys(p), {'Steady state F^*', ['Transient F, ' case_labels{end}]}, 'Location', 'best');
+    if p == 2
+        cb = colorbar(ax_hys(p)); cb.Label.String = 'Time [s]';
+    end
+
+    % --- Time histories: slip angle and lag F - F*
+    ax_hyst(p) = nexttile(tl, p + 2); hold(ax_hyst(p), 'on'); grid(ax_hyst(p), 'on');
+    yyaxis(ax_hyst(p), 'left');
+    plot(ax_hyst(p), t, alpha, 'b-', 'LineWidth', 1.4);
+    ylabel(ax_hyst(p), '\alpha [deg]');
+    yyaxis(ax_hyst(p), 'right');
+    plot(ax_hyst(p), t, F - Fs, 'r-', 'LineWidth', 1.4);
+    ylabel(ax_hyst(p), 'F - F^* [N]');
+    ax_hyst(p).YAxis(1).Color = 'b'; ax_hyst(p).YAxis(2).Color = 'r';
+    xline(ax_hyst(p), t_mark, ':', 'Color', [0.6 0.6 0.6], 'HandleVisibility', 'off');
+    xlabel(ax_hyst(p), 'Time [s]'); xlim(ax_hyst(p), [t(1), t(end)]);
+end
 %% Tab 11: Yaw-rate tracking error e = r_ref - r
 tab_err = uitab(tg, 'Title', 'Tracking Error', 'BackgroundColor', 'w');
 ax_err  = axes('Parent', tab_err); hold(ax_err, 'on'); grid(ax_err, 'on');

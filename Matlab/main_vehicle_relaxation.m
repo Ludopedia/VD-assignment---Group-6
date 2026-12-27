@@ -44,6 +44,9 @@ vehicle_param.relax = false;
 vehicle_param.relax = true;
 [X1, data1] = time_integration(vehicle_param, inputs);
 
+% Time constants
+tc = compute_time_constants(vehicle_param, inputs.V_ini);
+
 %% 3. Post-process
 compare_relaxation_tabs({X0, X1}, {data0, data1}, ...
                         {'\sigma = 0', '\sigma = 0.5 m'}, vehicle_param, inputs);
