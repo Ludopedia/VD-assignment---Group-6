@@ -12,7 +12,7 @@ clearvars;
 %% ================= Configuration =================
 target_K            = 3000;   % [Nm/(rad/s)] selected TV proportional gain
 align_to_matlab     = true;   % true: +X forward, +Y left, origin at (0,0)
-show_simcenter_noTV = false;   % true : 3-way plot (Sim no-TV, Sim TV, MATLAB TV) -> replaces Figs 6 & 7
+show_simcenter_noTV = true;   % true : 3-way plot (Sim no-TV, Sim TV, MATLAB TV) -> replaces Figs 6 & 7
                               % false: 2-way plot (Sim TV vs. MATLAB TV only)    -> saves 10..12_*.png
 
 scale     = 1.0;              % global figure dimension multiplier
