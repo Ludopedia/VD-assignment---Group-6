@@ -13,7 +13,8 @@ if isempty(projectRoot), projectRoot = pwd; end
 addpath(genpath(projectRoot));
 
 %% 1. Define parameters & simulation inputs
-vehicle_param = set_vehicle_param();
+relax=false;
+vehicle_param = set_vehicle_param(relax);
 if ~isfield(vehicle_param, 'dT_max')
     vehicle_param.dT_max = 250; % [Nm] fallback if not yet in set_vehicle_param
 end

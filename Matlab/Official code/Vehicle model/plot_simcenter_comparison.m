@@ -31,12 +31,10 @@ X_sim = -XY_in(:,1)/1000;  Y_sim = XY_in(:,2)/1000;      % [m], car drives in -X
 X_sim = X_sim - X_sim(1);  Y_sim = Y_sim - Y_sim(1);     % start both trajectories at the origin
 
 %% Output folder
+
 func_dir = fileparts(mfilename('fullpath'));
 img_dir  = fullfile(func_dir, 'figures');
-if ~isfolder(img_dir)
-    img_dir = fullfile(pwd, 'figures');
-    if ~isfolder(img_dir), mkdir(img_dir); end
-end
+if ~isfolder(img_dir), mkdir(img_dir); end
 
 fig = figure('Name', 'Section 1: MATLAB vs. Simcenter 3D Motion', ...
              'Color', 'w', 'Position', [100, 80, 1050, 700]);
@@ -64,6 +62,17 @@ xlabel(ax_xy, 'X [m]'); ylabel(ax_xy, 'Y [m]');
 legend(ax_xy, h, lbl, 'Location', 'northoutside', 'Orientation', 'horizontal');
 
 linkaxes([ax_vx, ax_vy], 'x');
+
+%% Font sizes (applied to all tabs)
+fs_axes   = 20;   % tick labels and axis labels
+fs_legend = 20;   % legend entries
+set(findall(fig, 'Type', 'axes'),     'FontSize', fs_axes);
+set(findall(fig, 'Type', 'legend'),   'FontSize', fs_legend);
+set(findall(fig, 'Type', 'colorbar'), 'FontSize', fs_axes);
+tls = findall(fig, 'Type', 'tiledlayout');
+for k = 1:numel(tls)
+    tls(k).Title.FontSize = fs_axes;   % title of each tiled layout
+end
 
 %% Export
 tabs_to_export = {tab_vx, 'S1_01_longitudinal_velocity'; ...

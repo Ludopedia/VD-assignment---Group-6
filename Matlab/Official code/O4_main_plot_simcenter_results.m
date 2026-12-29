@@ -28,13 +28,17 @@ base_dir = fileparts(mfilename('fullpath'));
 if isempty(base_dir), base_dir = pwd; end
 addpath(genpath(base_dir));
 
+% sc_dir  = fullfile(base_dir, 'Simcenter_Results');
+% img_dir = fullfile(base_dir, 'Images');
+% if ~isfolder(img_dir), mkdir(img_dir); end
 sc_dir  = fullfile(base_dir, 'Simcenter_Results');
-img_dir = fullfile(base_dir, 'Images');
+img_dir = fullfile(base_dir, 'Simcenter 3D Motion', 'figures');
 if ~isfolder(img_dir), mkdir(img_dir); end
 
 %% 1. Run MATLAB simulations (relaxation OFF, matching exported torques)
-vehicle_param               = set_vehicle_param();
-vehicle_param.relax         = false;
+relax = false;
+vehicle_param = set_vehicle_param(relax);
+
 vehicle_param.n_tyre_states = 0;
 inputs                      = set_inputs(vehicle_param);
 

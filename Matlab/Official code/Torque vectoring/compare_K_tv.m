@@ -40,12 +40,21 @@ for i = 1:n_cases
     leg_labels{i} = sprintf('K_{tv} = %g Nm/(rad/s)', K_tv_values(i));
 end
 
-% Locate existing 'Images' folder next to this function file
+% % Locate existing 'Images' folder next to this function file
+% func_dir = fileparts(mfilename('fullpath'));
+% img_dir  = fullfile(func_dir, 'Images');
+% if ~isfolder(img_dir)
+%     img_dir = fullfile(pwd, 'Images');
+% end
+%% Output folder
+
 func_dir = fileparts(mfilename('fullpath'));
-img_dir  = fullfile(func_dir, 'Images');
-if ~isfolder(img_dir)
-    img_dir = fullfile(pwd, 'Images');
-end
+img_dir  = fullfile(func_dir, 'figures');
+if ~isfolder(img_dir), mkdir(img_dir); end
+
+fig = figure('Name', 'Section 1: MATLAB vs. Simcenter 3D Motion', ...
+             'Color', 'w', 'Position', [100, 80, 1050, 700]);
+tg  = uitabgroup(fig);
 
 exports = {}; % cell array of {figure_handle, base_filename}
 

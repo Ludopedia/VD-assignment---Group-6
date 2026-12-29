@@ -59,10 +59,6 @@ print_tv_scorecard({X1}, {data1}, vehicle_param.K_tv, vehicle_param.dT_max);
 vehicle_param.relax = false;   % Simcenter export uses the Sec. 2.1 torques
 export_simcenter_torques({data0}, vehicle_param.K_tv, vehicle_param.K_tv, ...
                          inputs, vehicle_param, projectRoot);
-%% 3. Post-process: plots, scorecard, and Simcenter export
-% compare_K_tv(X_all, data_all, K_tv_values, vehicle_param, inputs, target_K);
-% print_tv_scorecard(X_all, data_all, K_tv_values, vehicle_param.dT_max);
-% export_simcenter_torques(data_all, K_tv_values, target_K, inputs, vehicle_param, projectRoot);
 
 
 %% ================= Local Helper Functions =================

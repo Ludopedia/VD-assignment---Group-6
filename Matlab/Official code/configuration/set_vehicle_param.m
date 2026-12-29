@@ -1,4 +1,4 @@
-function vehicle_param = set_vehicle_param()
+function vehicle_param = set_vehicle_param(relax)
 %
 % This function is for defining the vehicle parameters in a structure
 % 'vehicle_param'. 
@@ -10,7 +10,7 @@ vehicle_param.n_dofs = 7;
 vehicle_param.TV = false;
 
 %% Relaxation lentgh parameters
-vehicle_param.relax   = false;   % switch on/off for the comparison
+vehicle_param.relax   = relax;   % switch on/off for the comparison
 vehicle_param.sigma_x = 0.5;    % longitudinal relaxation length [m]
 vehicle_param.sigma_y = 0.5;    % lateral relaxation length [m]
 if vehicle_param.relax
